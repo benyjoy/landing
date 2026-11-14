@@ -29,12 +29,38 @@ nav ul {
 }
 nav ul a{
     text-decoration: none;
+}
+.Hero {
+    text-align: center;
 
+    padding: 70px 20px;
 
+    background-color: #32df4f;
+}
+.Hero h1 {
+    font-size: 40px;
 
+    margin-bottom: 15px;
 
+    color: rgb(23, 124, 138);
+}
+.Hero p {
+    font-size: 25px;
 
+    margin-bottom: 15px;
 
+    color: rgb(17, 94, 104)
+}
+.Link_hamin_safhe {
+    display: inline-block;
 
+    text-decoration: none;
+    
+    padding: 12px 30px;
 
+    color: rgb(65, 8, 119);
+
+}
+.Link_hamin_safhe:hover {
+    color: rgb(17, 94, 104);
 }
